@@ -1,2 +1,1 @@
-Welcome to the Test1 wiki!
-[Test2 Wiki](/3Gamma/Test2/wiki)
+Welcome to the Test1 wiki! [Jump to Test2 Wiki](/3Gamma/Test2/wiki)
